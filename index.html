@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matheus Henrique | Barbeiro em Campina Grande-PB</title>
+<meta name="claude:search" content="Landing page de um barbeiro com tema escuro e dourado. O visitante vê serviços da barbearia numa coleção que muda de cor, a área do curso de barbeiro com escolha de mensagem para WhatsApp, reels e o link de agendamento. Parece um site de moda de luxo, com palavra gigante atrás do retrato.">
+
+<meta name="description" content="Especialista em estilo masculino em Campina Grande-PB. Selagem, limpeza de pele, hidratação, pigmentação, sobrancelha, corte e barba. Educador na Hans Academy.">
+<meta property="og:title" content="Matheus Henrique | Barbeiro em Campina Grande-PB">
+<meta property="og:description" content="Transformo visuais e formo barbeiros de resultado.">
+<meta property="og:image" content="assets/images/post_2.jpg">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e0d0c; --bg2:#161412; --ink:#f3eee6; --mute:#a59d92; --line:rgba(243,238,230,.12);
+  --a:#d9a441; --a2:#7a4a12; --glow:rgba(217,164,65,.35);
+  --serif:'Cormorant Garamond',Georgia,serif; --display:'Anton',Impact,sans-serif; --sans:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--a);font-weight:600}
+h2.t{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,5.4vw,4.2rem);line-height:1.02;letter-spacing:-.01em}
+h2.t em{color:var(--a);font-style:italic}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;border-radius:999px;font-weight:600;font-size:.92rem;letter-spacing:.02em;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:0;font-family:inherit}
+.btn.p{background:var(--a);color:#16110a;box-shadow:0 10px 40px -10px var(--glow)}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 16px 50px -8px var(--glow)}
+.btn.g{border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.03)}
+.btn.g:hover{border-color:var(--a);color:var(--a)}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+
+/* grão de filme */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:80;transition:background .3s,backdrop-filter .3s}
+.nav.s{background:rgba(14,13,12,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:var(--display);letter-spacing:.06em;font-size:1.05rem}
+.brand img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid var(--a)}
+.nav ul{display:flex;gap:2rem;list-style:none;font-size:.82rem;color:var(--mute);font-weight:500}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{padding:.65rem 1.2rem;font-size:.82rem}
+@media(max-width:820px){.nav ul{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;padding-top:90px;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;
+  background:radial-gradient(60% 55% at 62% 42%,var(--glow),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(217,164,65,.12),transparent 70%),var(--bg)}
+.hero .giant{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-family:var(--display);font-size:clamp(7rem,27vw,25rem);line-height:.8;
+  color:transparent;-webkit-text-stroke:1.5px rgba(243,238,230,.16);white-space:nowrap;z-index:-1;letter-spacing:.02em;user-select:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:end;padding-bottom:3.5rem}
+.hero-copy{padding-bottom:1rem}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.7rem,6.6vw,5.6rem);line-height:.98;letter-spacing:-.015em;margin:1.1rem 0 1.4rem}
+.hero h1 em{color:var(--a)}
+.hero p.lead{color:var(--mute);max-width:46ch;font-size:1.05rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.stats{display:flex;gap:2.2rem;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.stats b{display:block;font-family:var(--display);font-size:1.9rem;letter-spacing:.03em}
+.stats span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.portrait{position:relative;justify-self:end;width:min(100%,480px);aspect-ratio:4/5;transform-style:preserve-3d;transition:transform .2s ease-out}
+.portrait .frame{position:absolute;inset:0;border-radius:240px 240px 24px 24px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 1px var(--line)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:contrast(1.05) saturate(.9)}
+.portrait .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(14,13,12,.85));}
+.chip{position:absolute;padding:.55rem .95rem;border-radius:999px;font-size:.78rem;font-weight:600;background:rgba(22,20,18,.78);border:1px solid var(--line);backdrop-filter:blur(10px);white-space:nowrap;animation:float 6s ease-in-out infinite;box-shadow:0 14px 40px -12px rgba(0,0,0,.8)}
+.chip i{font-style:normal;color:var(--a);margin-right:.4rem}
+.chip.c1{top:10%;left:-14%}.chip.c2{top:38%;right:-12%;animation-delay:-2s}.chip.c3{bottom:16%;left:-10%;animation-delay:-4s}.chip.c4{bottom:4%;right:-4%;animation-delay:-1s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.portrait{justify-self:center;width:min(86%,400px);order:-1;margin-top:1rem}.chip.c1{left:-4%}.chip.c2{right:-4%}.chip.c3{left:-2%}.hero{padding-top:70px}}
+
+/* MARQUEE */
+.marq{border-block:1px solid var(--line);overflow:hidden;background:var(--bg2);padding:1.1rem 0}
+.marq div{display:flex;gap:3rem;width:max-content;animation:mq 38s linear infinite;font-family:var(--display);font-size:1.5rem;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.marq span b{color:var(--a);margin-left:3rem;font-weight:400}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* COLEÇÃO DE SERVIÇOS */
+.coll{position:relative;padding:7rem 0 6rem;transition:background .8s;background:var(--cbg,var(--bg));overflow:hidden;isolation:isolate}
+.coll::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(55% 60% at 70% 45%,var(--cglow,var(--glow)),transparent 70%);transition:background .8s}
+.coll .big{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font-family:var(--display);font-size:clamp(6rem,24vw,22rem);line-height:.85;color:var(--cink,rgba(243,238,230,.07));white-space:nowrap;z-index:-1;transition:color .8s,opacity .5s;user-select:none;opacity:.9}
+.coll-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;min-height:520px}
+.svc-photo{justify-self:center;width:min(100%,360px);aspect-ratio:3/4;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 50px 90px -30px rgba(0,0,0,.9),0 0 0 1px var(--line);transform:rotate(-2deg);transition:transform .6s}
+.svc-photo img{width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform .9s}
+.svc-photo.sw img{opacity:0;transform:scale(1.06)}
+.svc-info .num{font-family:var(--display);font-size:1rem;letter-spacing:.2em;color:var(--ca,var(--a))}
+.svc-info h3{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1;margin:.6rem 0 1rem;font-style:italic}
+.svc-info p{color:var(--mute);max-width:44ch;font-size:1.02rem;min-height:3.2em}
+.svc-info .btn{margin-top:1.6rem;background:var(--ca,var(--a));color:#120d06}
+.ctrl{display:flex;align-items:center;gap:1rem;margin-top:2.6rem}
+.ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font-size:1.2rem;cursor:pointer;transition:.25s}
+.ctrl button:hover{border-color:var(--ca,var(--a));color:var(--ca,var(--a))}
+.count{font-family:var(--display);letter-spacing:.12em;font-size:1.1rem}.count small{color:var(--mute);font-size:.9rem}
+.dots{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.dots button{width:auto;height:auto;padding:.45rem .8rem;border-radius:999px;font-size:.72rem;font-family:var(--sans);font-weight:600;letter-spacing:.04em;color:var(--mute)}
+.dots button[aria-current=true]{background:var(--ca,var(--a));color:#120d06;border-color:transparent}
+.bar{height:2px;background:var(--line);margin-top:1.6rem;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ca,var(--a))}
+.perks{display:flex;gap:1rem;flex-wrap:wrap;margin-top:3rem}
+.perks div{padding:.8rem 1.2rem;border:1px dashed var(--line);border-radius:14px;font-size:.9rem;color:var(--mute)}
+@media(max-width:860px){.stage{grid-template-columns:1fr;min-height:0}.dots{margin-left:0;width:100%}}
+
+/* EDUCADOR */
+.edu{padding:8rem 0;position:relative}
+.edu-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.edu-img{position:relative}
+.edu-img img{border-radius:22px;width:100%;box-shadow:0 40px 90px -30px #000;filter:grayscale(.15)}
+.edu-img .tag{position:absolute;right:-1.2rem;bottom:2rem;background:var(--a);color:#16110a;font-weight:700;padding:.8rem 1.2rem;border-radius:14px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;transform:rotate(3deg)}
+.quote{font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.18;margin:1.4rem 0;font-style:italic}
+.quote b{color:var(--a);font-weight:600}
+.edu p{color:var(--mute);max-width:52ch}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0}
+.pillars div{border-top:1px solid var(--a);padding-top:.9rem}
+.pillars b{display:block;font-family:var(--display);letter-spacing:.06em;font-size:1.1rem}
+.pillars span{font-size:.82rem;color:var(--mute)}
+.tri{margin-top:2rem;padding:1.5rem;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.03)}
+.tri h4{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--a);margin-bottom:1rem}
+.opts{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
+.opts button{padding:.65rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 .85rem var(--sans);cursor:pointer;transition:.2s}
+.opts button[aria-pressed=true]{background:var(--a);color:#16110a;border-color:var(--a)}
+@media(max-width:900px){.edu-grid{grid-template-columns:1fr;gap:2.5rem}.edu-img .tag{right:.5rem}.pillars{grid-template-columns:1fr}}
+
+/* REELS */
+.reels{padding:6rem 0;background:var(--bg2);border-block:1px solid var(--line)}
+.reels-head{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.rail{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1rem}
+.reel{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line);transition:transform .35s,border-color .35s}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.reel:hover{transform:translateY(-6px);border-color:var(--a)}.reel:hover img{transform:scale(1.06)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.88))}
+.reel figcaption{position:absolute;left:.9rem;right:.9rem;bottom:.8rem;z-index:2;font-size:.78rem;line-height:1.35}
+.reel figcaption small{display:block;color:var(--a);font-weight:700;letter-spacing:.1em;font-size:.65rem;margin-bottom:.2rem}
+
+/* LOCAL */
+.loc{padding:7rem 0}
+.loc-box{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center;padding:3rem;border-radius:28px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(217,164,65,.09),rgba(255,255,255,.02))}
+.loc-box p{color:var(--mute);margin:1rem 0 1.8rem;max-width:46ch}
+.loc-box .row{display:flex;gap:.8rem;flex-wrap:wrap}
+.loc-img{border-radius:20px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 70px -25px #000}
+.loc-img img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.loc-box{grid-template-columns:1fr;padding:1.6rem}}
+
+footer{padding:3rem 0 5rem;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+footer a{color:var(--ink);border-bottom:1px solid var(--a)}
+.fab{position:fixed;right:1.2rem;bottom:1.2rem;z-index:85;display:flex;align-items:center;gap:.6rem;padding:.9rem 1.3rem;border-radius:999px;background:var(--a);color:#16110a;font-weight:700;font-size:.88rem;box-shadow:0 14px 40px -8px var(--glow)}
+
+/* revelar */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><img src="assets/images/profile.jpg" alt="Foto de Matheus Henrique" width="34" height="34">MATHEUS HENRIQUE</a>
+    <ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#educador">Educador</a></li>
+      <li><a href="#reels">Reels</a></li>
+      <li><a href="#local">Local</a></li>
+    </ul>
+    <a class="btn p" href="https://sites.appbarber.com.br/5?service=1221258&employee=4787306" target="_blank" rel="noopener">Agendar</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="giant" aria-hidden="true" id="giant">BARBEIRO</div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow rv">Campina Grande · PB</span>
+      <h1 class="rv">Especialista em <em>estilo masculino.</em></h1>
+      <p class="lead rv">Transformo visuais e formo barbeiros de resultado. Atendimento na barbearia, com a experiência completa: do corte à terapia de barbearia, com café.</p>
+      <div class="cta rv">
+        <a class="btn p" href="https://sites.appbarber.com.br/5?service=1221258&employee=4787306" target="_blank" rel="noopener">Agendar meu horário &rarr;</a>
+        <a class="btn g" href="#educador">Quero ser barbeiro</a>
+      </div>
+      <div class="stats rv">
+        <div><b>2.269</b><span>seguidores</span></div>
+        <div><b>69</b><span>posts</span></div>
+        <div><b>Hans</b><span>Academy · educador</span></div>
+      </div>
+    </div>
+    <div class="portrait rv" id="portrait">
+      <div class="frame"><img src="assets/images/post_2.jpg" alt="Retrato de Matheus Henrique, barbeiro, de camiseta preta e colar" width="640" height="640" fetchpriority="high"></div>
+      <span class="chip c1"><i>✂</i>Corte e barba</span>
+      <span class="chip c2"><i>💆</i>Selagem</span>
+      <span class="chip c3"><i>☕</i>Tem café</span>
+      <span class="chip c4"><i>🎓</i>Educador Hans Academy</span>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<!-- COLEÇÃO -->
+<section class="coll" id="servicos">
+  <div class="big" id="big" aria-hidden="true">SELAGEM</div>
+  <div class="wrap">
+    <div class="coll-head">
+      <div class="rv"><span class="eyebrow">A experiência completa</span>
+        <h2 class="t" style="margin-top:.8rem">Serviços da <em>barbearia</em></h2></div>
+      <p style="color:var(--mute);max-width:36ch" class="rv">“Aqui a experiência é completa!” Escolha um serviço e veja a página mudar de clima.</p>
+    </div>
+    <div class="stage">
+      <div class="svc-photo" id="svcPhoto"><img id="svcImg" src="assets/images/post_4.jpg" alt="Matheus atendendo um cliente na barbearia" width="640" height="640"></div>
+      <div class="svc-info">
+        <div class="num" id="svcNum">01</div>
+        <h3 id="svcName">Selagem</h3>
+        <p id="svcDesc"></p>
+        <a class="btn" id="svcBtn" href="https://sites.appbarber.com.br/5?service=1221258&employee=4787306" target="_blank" rel="noopener">Agendar este serviço &rarr;</a>
+        <div class="ctrl">
+          <button id="prev" aria-label="Serviço anterior">&larr;</button>
+          <button id="next" aria-label="Próximo serviço">&rarr;</button>
+          <div class="count"><span id="cur">01</span> <small>/ 07</small></div>
+        </div>
+        <div class="ctrl" style="margin-top:1.2rem"><div class="dots" id="dots"></div></div>
+        <div class="bar"><i id="bar"></i></div>
+      </div>
+    </div>
+    <div class="perks rv">
+      <div>☕ Tem café</div>
+      <div>😂 E aquela terapia de barbearia que todo cliente gosta</div>
+      <div>📍 Campina Grande-PB</div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCADOR -->
+<section class="edu" id="educador">
+  <div class="wrap edu-grid">
+    <div class="edu-img rv">
+      <img src="assets/images/post_1.jpg" alt="Matheus Henrique no cartaz da Hans Academy Barbeiro" width="640" height="640" loading="lazy">
+      <span class="tag">Educador · Hans Academy</span>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">De barbeiro a educador</span>
+      <p class="quote">“Quem aprende só a cortar cabelo, aprende uma profissão. Mas quem aprende <b>visão, método e mentalidade</b>… muda de vida.”</p>
+      <p>Uma nova missão, o mesmo propósito: ensinar técnica, disciplina e visão para formar novos profissionais prontos para viver da barbearia.</p>
+      <div class="pillars">
+        <div><b>Precisão</b><span>Cada corte carrega precisão.</span></div>
+        <div><b>Propósito</b><span>Cada aula carrega propósito.</span></div>
+        <div><b>História</b><span>Cada aluno pode mudar a sua.</span></div>
+      </div>
+      <div class="tri">
+        <h4>Quero ser um barbeiro de resultado</h4>
+        <div class="opts" id="opts">
+          <button aria-pressed="true" data-m="Olá! Tenho interesse no curso e gostaria de mais informações.">Informações do curso</button>
+          <button aria-pressed="false" data-m="Olá! Quero aprender do zero e já começar faturando. Pode me explicar como funciona o curso?">Começar do zero</button>
+          <button aria-pressed="false" data-m="Olá! Já trabalho com barbearia e tenho interesse no curso. Gostaria de mais informações.">Já sou barbeiro</button>
+        </div>
+        <a class="btn p" id="waBtn" href="#" target="_blank" rel="noopener">Falar no WhatsApp &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REELS -->
+<section class="reels" id="reels">
+  <div class="wrap">
+    <div class="reels-head">
+      <div class="rv"><span class="eyebrow">Direto do Instagram</span>
+        <h2 class="t" style="margin-top:.8rem">Dia de <em>atendimento</em></h2></div>
+      <a class="btn g rv" href="https://www.instagram.com/esseematheus" target="_blank" rel="noopener">@esseematheus &rarr;</a>
+    </div>
+    <div class="rail" id="rail"></div>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section class="loc" id="local">
+  <div class="wrap">
+    <div class="loc-box rv">
+      <div>
+        <span class="eyebrow">Hans Barbearia · Campina Grande-PB</span>
+        <h2 class="t" style="margin-top:.8rem">Vem conhecer e sair <em>renovado.</em></h2>
+        <p>Agende pelo link e escolha o seu horário. Para ver a localização da barbearia, abra o mapa.</p>
+        <div class="row">
+          <a class="btn p" href="https://sites.appbarber.com.br/5?service=1221258&employee=4787306" target="_blank" rel="noopener">Agendar horário &rarr;</a>
+          <a class="btn g" href="https://maps.apple/p/iXAHWqN1CWvr31" target="_blank" rel="noopener">Ver localização</a>
+        </div>
+      </div>
+      <div class="loc-img"><img src="assets/images/post_12.jpg" alt="Matheus com uma caneca da Hans, dentro da barbearia" width="640" height="640" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Matheus Henrique · Barbeiro em Campina Grande-PB</span>
+    <span>Educador <a href="https://www.instagram.com/hans_barbearia" target="_blank" rel="noopener">@hans_barbearia</a> · <a href="https://www.instagram.com/esseematheus" target="_blank" rel="noopener">@esseematheus</a></span>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://sites.appbarber.com.br/5?service=1221258&employee=4787306" target="_blank" rel="noopener">✂ Agendar</a>
+
+<script>
+(function(){
+  var BOOK='https://sites.appbarber.com.br/5?service=1221258&employee=4787306';
+  var WA='https://wa.me/5583991139159?text=';
+  var $=function(s){return document.querySelector(s)};
+
+  // faixa em movimento
+  var words=['Selagem','Limpeza de pele','Hidratação','Pigmentação','Depilação na cera','Sobrancelha','Corte e barba','Campina Grande'];
+  var h='';for(var k=0;k<2;k++)words.forEach(function(w){h+='<span>'+w+'<b>✦</b></span>'});
+  $('#mq').innerHTML=h;
+  $('#yr').textContent=new Date().getFullYear();
+
+  // nav
+  var nav=$('#nav');addEventListener('scroll',function(){nav.classList.toggle('s',scrollY>40)},{passive:true});
+
+  // revelar
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+
+  // inclinação do retrato
+  var p=$('#portrait'),g=$('#giant');
+  if(matchMedia('(hover:hover)').matches){
+    addEventListener('mousemove',function(e){
+      var x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
+      p.style.transform='perspective(900px) rotateY('+(x*10)+'deg) rotateX('+(-y*8)+'deg)';
+      g.style.transform='translate(calc(-50% + '+(-x*40)+'px),calc(-50% + '+(-y*24)+'px))';
+    },{passive:true});
+  }
+
+  // COLEÇÃO: cada serviço muda a cor da seção
+  var S=[
+   {n:'Selagem',big:'SELAGEM',img:'post_4.jpg',alt:'Atendimento de selagem na barbearia',d:'Vamos de selagem aqui em Campina Grande.',a:'#e0a43a',bg:'#14100a',glow:'rgba(224,164,58,.30)'},
+   {n:'Limpeza de pele',big:'PELE',img:'post_3.jpg',alt:'Matheus, com a pergunta sobre os serviços da barbearia',d:'Cuidado com a pele, parte da experiência completa da barbearia.',a:'#7fd1c1',bg:'#0a1412',glow:'rgba(127,209,193,.26)'},
+   {n:'Hidratação',big:'HIDRATA',img:'post_6.jpg',alt:'Cliente sorrindo com a capa da Hans Barbearia',d:'Hidratação para sair daqui renovado.',a:'#78b4f0',bg:'#0a111a',glow:'rgba(120,180,240,.26)'},
+   {n:'Pigmentação',big:'PIGMENTO',img:'post_5.jpg',alt:'Matheus gravando um vídeo na barbearia',d:'Pigmentação feita com atenção ao detalhe.',a:'#c98cf0',bg:'#120a18',glow:'rgba(201,140,240,.26)'},
+   {n:'Depilação na cera',big:'CERA',img:'post_11.jpg',alt:'Cliente sorrindo ao lado de Matheus',d:'Depilação na cera de ouvido e nariz.',a:'#f08a6a',bg:'#190d0a',glow:'rgba(240,138,106,.26)'},
+   {n:'Sobrancelha',big:'OLHAR',img:'post_9.jpg',alt:'Matheus em frente ao espelho da barbearia',d:'O acabamento que muda a expressão.',a:'#e8d27a',bg:'#15130a',glow:'rgba(232,210,122,.26)'},
+   {n:'Corte e barba',big:'CORTE',img:'post_10.jpg',alt:'Matheus fazendo a barba de um cliente',d:'O clássico, bem feito. Corte e barba na régua.',a:'#e5584a',bg:'#190b0a',glow:'rgba(229,88,74,.28)'}
+  ];
+  var i=0,timer,coll=$('#servicos'),T=6500;
+  var dots=$('#dots');
+  S.forEach(function(s,k){var b=document.createElement('button');b.textContent=s.n;b.onclick=function(){go(k,true)};dots.appendChild(b)});
+  function pad(n){return String(n+1).padStart(2,'0')}
+  function go(k,manual){
+    i=(k+S.length)%S.length;var s=S[i];
+    var ph=$('#svcPhoto');ph.classList.add('sw');
+    setTimeout(function(){var im=$('#svcImg');im.src='assets/images/'+s.img;im.alt=s.alt;ph.classList.remove('sw')},300);
+    $('#svcNum').textContent=pad(i);$('#cur').textContent=pad(i);
+    $('#svcName').textContent=s.n;$('#svcDesc').textContent=s.d;$('#big').textContent=s.big;
+    coll.style.setProperty('--cbg',s.bg);coll.style.setProperty('--cglow',s.glow);coll.style.setProperty('--ca',s.a);
+    coll.style.setProperty('--cink',s.a+'1f');
+    Array.prototype.forEach.call(dots.children,function(d,j){d.setAttribute('aria-current',j===i)});
+    var bar=$('#bar');bar.style.transition='none';bar.style.width='0';
+    requestAnimationFrame(function(){requestAnimationFrame(function(){bar.style.transition='width '+T+'ms linear';bar.style.width='100%'})});
+    clearTimeout(timer);if(!manual||true)timer=setTimeout(function(){go(i+1)},T);
+  }
+  $('#next').onclick=function(){go(i+1,true)};$('#prev').onclick=function(){go(i-1,true)};
+  coll.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i+1,true);if(e.key==='ArrowLeft')go(i-1,true)});
+  go(0);
+
+  // triagem do curso (WhatsApp real do curso)
+  var wa=$('#waBtn'),opts=$('#opts');
+  function setWa(m){wa.href=WA+encodeURIComponent(m)}
+  setWa(opts.children[0].dataset.m);
+  opts.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    Array.prototype.forEach.call(opts.children,function(x){x.setAttribute('aria-pressed',x===b)});setWa(b.dataset.m)});
+
+  // reels reais do perfil
+  var R=[
+   ['post_4.jpg','DX Selagem','Dgn1VhdhZAK','Vamos de selagem aqui em Campina Grande'],
+   ['post_5.jpg','Reel','DggYJuqMRkY','Não dá pra competir com quem tá se divertindo'],
+   ['post_7.jpg','Reel','DgIf5W7hx5Z','Vida de um barbeiro'],
+   ['post_8.jpg','Dica de estilo','DfzngA4BjoL','Dica de estilo de barba caso sua barba esteja falhada'],
+   ['post_10.jpg','Atendimento','De8-8MNRvF1','Dia de atendimento aqui em Campina Grande'],
+   ['post_11.jpg','Atendimento','Det_1b6hQek','O céu existe'],
+   ['post_12.jpg','Botox capilar','Derok6ZBWJb','Bora de atendimento: botox capilar'],
+   ['post_9.jpg','Atendimento','DfhZsa8BEGX','Vamos de atendimento aqui em Campina Grande'],
+   ['post_6.jpg','Atendimento','DgcKLRohtpC','Dia de atendimento aqui na barbearia']
+  ];
+  var rh='';R.forEach(function(r){
+    var tag=r[1]==='DX Selagem'?'Selagem':r[1];
+    rh+='<a href="https://www.instagram.com/esseematheus/reel/'+r[2]+'/" target="_blank" rel="noopener"><figure class="reel"><img src="assets/images/'+r[0]+'" alt="'+r[3]+'" loading="lazy" width="640" height="640"><figcaption><small>'+tag.toUpperCase()+'</small>'+r[3]+'</figcaption></figure></a>';
+  });
+  $('#rail').innerHTML=rh;
+})();
+</script>
+</body>
+</html>
